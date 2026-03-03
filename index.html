@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Project 5, Html and JavaScript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/form-validation.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Chapter 5 Form Validation Project</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Form</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p>I think I'm starting to understand coding a bit better now.</p>
+        <h2>Contact Form</h2>
+        <form id="contactForm" action="#" method="post">
+
+        <div>
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" class="required" required>
+        </div>
+
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" class="required" required>
+        </div>
+
+        <div>
+            <label for="inquiryType">Inquiry Type:</label>
+            <select id="inquiryType" name="inquiryType" class="required" required>
+                <option value="">-- Select an Option --</option>
+                <option value="general">General Question</option>
+                <option value="support">Support</option>
+                <option value="feedback">Feedback</option>
+            </select>
+        </div>
+        
+        <div>
+    <input type="button" id="submitBtn" value="Submit">
+</div>
+
+    </form>
+    <p>
+    Required fields missing: 
+    <span id="missing-count">0</span>
+</p>
+</main>
+    </main>
+
+    <footer>
+        <p>&copy; Alejandro Gonzalez. March 2, 2026</p>
+    </footer>
+
+</body>
+</html>

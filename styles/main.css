@@ -1,0 +1,7 @@
+.required {
+    border: 2px solid gold;
+}
+.invalid-email {
+    border: 2px solid red;
+    background-color: #ffe6e6; /* Optional light red background */
+}
